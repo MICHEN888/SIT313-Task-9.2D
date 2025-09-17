@@ -1,0 +1,150 @@
+.payment-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 105px);
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.payment-card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 32px;
+    width: 100%;
+    max-width: 480px;
+    transition: transform 0.3s ease;
+}
+
+.payment-card:hover {
+    transform: translateY(-5px);
+}
+
+.payment-title {
+    color: #32325d;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.payment-subtitle {
+    color: #6b7c93;
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 14px;
+}
+
+.payment-amount {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f6f9fc;
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+}
+
+.amount-label {
+    color: #6b7c93;
+    font-size: 14px;
+}
+
+.amount-value {
+    color: #32325d;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.card-element-container {
+    margin: 20px 0;
+    padding: 16px;
+    border: 1px solid #e1e8ed;
+    border-radius: 8px;
+    transition: border-color 0.3s ease;
+}
+
+.card-element-container:hover {
+    border-color: #6772e5;
+}
+
+.error-message {
+    color: #e25950;
+    background-color: #fef7f6;
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin: 16px 0;
+    font-size: 14px;
+    border-left: 4px solid #e25950;
+}
+
+.pay-button {
+    width: 100%;
+    padding: 16px;
+    background-color: #6772e5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.pay-button:hover:not(:disabled) {
+    background-color: #5469d4;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(103, 114, 229, 0.3);
+}
+
+.pay-button:disabled {
+    background-color: #aab7c4;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.spinner {
+    width: 18px;
+    height: 18px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: white;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.security-note {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    color: #6b7c93;
+    font-size: 13px;
+}
+
+.lock-icon {
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    .payment-card {
+        padding: 24px;
+    }
+
+    .payment-title {
+        font-size: 20px;
+    }
+}
